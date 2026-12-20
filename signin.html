@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Create an account</title>
+    <link rel="stylesheet" href="try1.css" />
+
+</head>
+<body>
+    <section id="signing-in">
+    <header>
+      <h1>CodeLearn</h1>
+    </header>
+
+    <main>
+      <h1>Create an account</h1>
+      <form id="signin-account-form">
+        <label for="signup-name">Name</label>
+        <input type="text" id="signup-name" name="name" required="required" minlength="2" maxlength="80" placeholder="Your name" />
+        <br />
+        <label for="signup-email">Email</label>
+        <input type="email" id="signup-email" name="email" required="required" placeholder="student@example.com" />
+        <br />
+        <label for="signup-password">Password</label>
+        <input type="password" id="signup-password" name="password" required="required" minlength="8" maxlength="128" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,128}" title="Use at least 8 characters, including a letter and a number." placeholder="At least 8 characters" />
+        <br />
+        <button type="submit">Create my account</button>
+      </form>
+      <p>Already have an account? <a href="login.html">Log in</a></p>
+    </main>
+    
+    <footer id="signin-footer">
+      <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+    </footer>
+  </section>
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

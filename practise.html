@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Programming Practice</title>
+    <!-- Link to the shared external CSS file -->
+    <link rel="stylesheet" href="try1.css" />
+
+</head>
+
+<body>
+
+  <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html" class="active">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="questions-main">
+    <section class="page-intro">
+      <h2>Programming Practice</h2>
+      <p>Work through the questions below, use a hint if you are stuck, and mark each question as completed to track your progress. <a href="home.html">Change language, topic or difficulty</a>.</p>
+    </section>
+    <!-- ================= 2. QUESTIONS BANK (ALL LANGUAGES) ================= -->
+    <section id="questions-list" class="questions-container">
+
+      <!-- C++ Question 1 -->
+      <div class="question-card" data-language="cpp" data-topic="loops" data-difficulty="easy">
+        <div class="question-header">
+          <h3>Sum of Even Numbers</h3>
+          <span class="badge lang-tag">C++</span>
+          <span class="badge difficulty-easy">Easy</span>
+          <span class="badge topic-tag">Loops</span>
+        </div>
+        <p class="question-text">Write a C++ program that takes a positive integer <strong>N</strong> and calculates the sum of all even numbers from 1 to N.</p>
+        <pre class="code-block"><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main() {
+    int n, sum = 0;
+    // Complete logic here
+    return 0;
+}</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Use a <code>for</code> loop and check if <code>i % 2 == 0</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Loop from 1 to <code>n</code>, add <code>i</code> to <code>sum</code> when <code>i % 2 == 0</code>, then print <code>sum</code> with <code>cout</code>.</p>
+          </div>
+        </details>
+    </div>
+
+      <!-- C++ Question 2 -->
+      <div class="question-card" data-language="cpp" data-topic="arrays" data-difficulty="medium">
+        <div class="question-header">
+          <h3>Find the Maximum Element in an Array</h3>
+          <span class="badge lang-tag">C++</span>
+          <span class="badge difficulty-medium">Medium</span>
+          <span class="badge topic-tag">Arrays</span>
+        </div>
+        <p class="question-text">Given an array of 5 integers, write a C++ function to find and return the largest number.</p>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Assume <code>arr[0]</code> is the maximum and compare it against all other elements.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Initialize <code>maxVal = arr[0]</code>, loop from index 1 to 4, and update <code>maxVal</code> whenever <code>arr[i] &gt; maxVal</code>.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Java Question 1 -->
+      <div class="question-card" data-language="java" data-topic="loops" data-difficulty="easy">
+        <div class="question-header">
+          <h3>Multiplication Table Generator</h3>
+          <span class="badge lang-tag">Java</span>
+          <span class="badge difficulty-easy">Easy</span>
+          <span class="badge topic-tag">Loops</span>
+        </div>
+        <p class="question-text">Write a Java program that reads an integer <strong>N</strong> and prints its multiplication table from 1 to 10.</p>
+        <pre class="code-block"><code>import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        // Write loop here
+    }
+}</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Use <code>for (int i = 1; i &lt;= 10; i++)</code> and print <code>n + " x " + i + " = " + (n * i)</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Iterate <code>i</code> from 1 to 10 using a standard <code>for</code> loop and use <code>System.out.println()</code> for formatted output.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Java Question 2 -->
+      <div class="question-card" data-language="java" data-topic="arrays" data-difficulty="medium">
+        <div class="question-header">
+          <h3>Count Vowels in a String</h3>
+          <span class="badge lang-tag">Java</span>
+          <span class="badge difficulty-medium">Medium</span>
+          <span class="badge topic-tag">Arrays &amp; Strings</span>
+        </div>
+        <p class="question-text">Write a Java method that accepts a String and returns the total number of vowels (a, e, i, o, u).</p>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Convert the string using <code>toLowerCase()</code> and loop using <code>str.charAt(i)</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Check each character against <code>'a', 'e', 'i', 'o', 'u'</code> and increment a counter variable.</p>
+          </div>
+        </details>
+    </div>
+
+      <!-- Python Question 1 -->
+      <div class="question-card" data-language="python" data-topic="arrays" data-difficulty="easy">
+        <div class="question-header">
+          <h3>Filter Positive Numbers from a List</h3>
+          <span class="badge lang-tag">Python</span>
+          <span class="badge difficulty-easy">Easy</span>
+          <span class="badge topic-tag">Lists</span>
+        </div>
+        <p class="question-text">Given a list of integers, write a Python script that creates a new list containing only the positive numbers.</p>
+        <pre class="code-block"><code>numbers = [-4, 12, 0, 7, -9, 3]
+# Create positive_numbers list here</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Use a list comprehension: <code>[x for x in numbers if x &gt; 0]</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Loop through <code>numbers</code> and append any element greater than 0, or use a one-line list comprehension.</p>
+          </div>
+        </details>
+    </div>
+
+      <!-- Python Question 2 -->
+      <div class="question-card" data-language="python" data-topic="functions" data-difficulty="medium">
+        <div class="question-header">
+          <h3>Palindrome Checker Function</h3>
+          <span class="badge lang-tag">Python</span>
+          <span class="badge difficulty-medium">Medium</span>
+          <span class="badge topic-tag">Functions</span>
+        </div>
+        <p class="question-text">Write a Python function <code>is_palindrome(word)</code> that returns <code>True</code> if the word reads the same backward, and <code>False</code> otherwise.</p>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>In Python, you can reverse a string using slicing: <code>word[::-1]</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Normalize case with <code>word.lower()</code> and compare <code>word == word[::-1]</code>.</p>
+          </div>
+        </details>
+    </div>
+
+      <!-- JavaScript Question 1 -->
+      <div class="question-card" data-language="javascript" data-topic="functions" data-difficulty="easy">
+        <div class="question-header">
+          <h3>Calculate Array Average</h3>
+          <span class="badge lang-tag">JavaScript</span>
+          <span class="badge difficulty-easy">Easy</span>
+          <span class="badge topic-tag">Functions</span>
+        </div>
+        <p class="question-text">Write a JavaScript function <code>getAverage(scores)</code> that takes an array of numbers and returns their average.</p>
+        <pre class="code-block"><code>function getAverage(scores) {
+  // Calculate sum and divide by length
+}</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Sum all elements using a loop or <code>.reduce()</code>, then divide by <code>scores.length</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Use <code>scores.reduce((acc, val) =&gt; acc + val, 0) / scores.length</code> (and handle empty arrays safely).</p>
+          </div>
+        </details>
+    </div>
+
+      <!-- C++ Functions (Hard) -->
+      <div class="question-card" data-language="cpp" data-topic="functions" data-difficulty="hard">
+        <div class="question-header">
+          <h3>Recursive Greatest Common Divisor</h3>
+          <span class="badge lang-tag">C++</span>
+          <span class="badge difficulty-hard">Hard</span>
+          <span class="badge topic-tag">Functions</span>
+        </div>
+        <p class="question-text">Write a recursive C++ function <code>int gcd(int a, int b)</code> that returns the greatest common divisor of two positive integers using Euclid's algorithm.</p>
+        <pre class="code-block"><code>int gcd(int a, int b) {
+    // Base case and recursive call here
+}</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>gcd(a, b) equals gcd(b, a % b), and the recursion stops when <code>b == 0</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p><code>if (b == 0) return a; return gcd(b, a % b);</code> Each call makes the second number smaller, so it always reaches the base case. Example: gcd(48, 18) → gcd(18, 12) → gcd(12, 6) → gcd(6, 0) = 6.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- C++ Loops (Hard) -->
+      <div class="question-card" data-language="cpp" data-topic="loops" data-difficulty="hard">
+        <div class="question-header">
+          <h3>Print a Number Pyramid</h3>
+          <span class="badge lang-tag">C++</span>
+          <span class="badge difficulty-hard">Hard</span>
+          <span class="badge topic-tag">Loops</span>
+        </div>
+        <p class="question-text">Read an integer <strong>N</strong> and print a centred pyramid of N rows, where row <code>i</code> contains the numbers 1 to i separated by spaces.</p>
+        <pre class="code-block"><code>// N = 3 prints:
+//     1
+//    1 2
+//   1 2 3</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Use an outer loop for rows and two inner loops: one for leading spaces (N - i) and one for the numbers.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>For each row <code>i</code> from 1 to N: print <code>N - i</code> spaces, then loop <code>j</code> from 1 to i printing <code>j</code> followed by a space, then print a newline.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Java Functions (Medium) -->
+      <div class="question-card" data-language="java" data-topic="functions" data-difficulty="medium">
+        <div class="question-header">
+          <h3>Prime Number Method</h3>
+          <span class="badge lang-tag">Java</span>
+          <span class="badge difficulty-medium">Medium</span>
+          <span class="badge topic-tag">Functions</span>
+        </div>
+        <p class="question-text">Write a Java method <code>static boolean isPrime(int n)</code> that returns <code>true</code> if n is a prime number.</p>
+        <pre class="code-block"><code>static boolean isPrime(int n) {
+    // Return true if n is prime
+}</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>A number below 2 is not prime. You only need to test divisors up to the square root of n.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p><code>if (n &lt; 2) return false; for (int i = 2; i * i &lt;= n; i++) if (n % i == 0) return false; return true;</code> Stopping at √n works because any larger divisor pairs with a smaller one already tested.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Java Arrays (Hard) -->
+      <div class="question-card" data-language="java" data-topic="arrays" data-difficulty="hard">
+        <div class="question-header">
+          <h3>Second Largest Element</h3>
+          <span class="badge lang-tag">Java</span>
+          <span class="badge difficulty-hard">Hard</span>
+          <span class="badge topic-tag">Arrays</span>
+        </div>
+        <p class="question-text">Given an <code>int[]</code> array with at least two different values, find the second largest value in a single pass, without sorting.</p>
+        <pre class="code-block"><code>int[] nums = {12, 35, 1, 10, 34, 1};
+// Expected output: 34</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Keep two variables, <code>largest</code> and <code>second</code>, and update both as you scan the array.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Start both at <code>Integer.MIN_VALUE</code>. For each x: if x &gt; largest, set second = largest and largest = x; else if x &gt; second and x != largest, set second = x. This runs in O(n) time.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Python Loops (Easy) -->
+      <div class="question-card" data-language="python" data-topic="loops" data-difficulty="easy">
+        <div class="question-header">
+          <h3>FizzBuzz</h3>
+          <span class="badge lang-tag">Python</span>
+          <span class="badge difficulty-easy">Easy</span>
+          <span class="badge topic-tag">Loops</span>
+        </div>
+        <p class="question-text">Print the numbers from 1 to 30. For multiples of 3 print <strong>Fizz</strong>, for multiples of 5 print <strong>Buzz</strong>, and for multiples of both print <strong>FizzBuzz</strong>.</p>
+        <pre class="code-block"><code>for i in range(1, 31):
+    # Your code here
+    pass</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Check the "both" case (divisible by 15) first, otherwise it will never be reached.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p>Inside the loop: <code>if i % 15 == 0: print("FizzBuzz")</code>, <code>elif i % 3 == 0: print("Fizz")</code>, <code>elif i % 5 == 0: print("Buzz")</code>, <code>else: print(i)</code>.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- Python Functions (Hard) -->
+      <div class="question-card" data-language="python" data-topic="functions" data-difficulty="hard">
+        <div class="question-header">
+          <h3>Flatten a Nested List</h3>
+          <span class="badge lang-tag">Python</span>
+          <span class="badge difficulty-hard">Hard</span>
+          <span class="badge topic-tag">Functions</span>
+        </div>
+        <p class="question-text">Write a function <code>flatten(items)</code> that turns a list containing numbers and nested lists of any depth into one flat list.</p>
+        <pre class="code-block"><code>print(flatten([1, [2, [3, 4]], 5]))
+# Expected output: [1, 2, 3, 4, 5]</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Use recursion: if an element is itself a list, flatten it and add its items to the result.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p><code>result = []</code>; for each <code>x</code> in items: if <code>isinstance(x, list)</code> then <code>result.extend(flatten(x))</code>, else <code>result.append(x)</code>; finally <code>return result</code>.</p>
+          </div>
+        </details>
+      </div>
+
+      <!-- JavaScript Loops (Medium) -->
+      <div class="question-card" data-language="javascript" data-topic="loops" data-difficulty="medium">
+        <div class="question-header">
+          <h3>Sum of Digits</h3>
+          <span class="badge lang-tag">JavaScript</span>
+          <span class="badge difficulty-medium">Medium</span>
+          <span class="badge topic-tag">Loops</span>
+        </div>
+        <p class="question-text">Write a function <code>sumDigits(n)</code> that returns the sum of the digits of a positive integer using a <code>while</code> loop (no strings).</p>
+        <pre class="code-block"><code>console.log(sumDigits(4096)); // 19</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p><code>n % 10</code> gives the last digit and <code>Math.floor(n / 10)</code> removes it.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p><code>let sum = 0; while (n &gt; 0) { sum += n % 10; n = Math.floor(n / 10); } return sum;</code></p>
+          </div>
+        </details>
+      </div>
+
+      <!-- JavaScript Arrays (Hard) -->
+      <div class="question-card" data-language="javascript" data-topic="arrays" data-difficulty="hard">
+        <div class="question-header">
+          <h3>Two Sum</h3>
+          <span class="badge lang-tag">JavaScript</span>
+          <span class="badge difficulty-hard">Hard</span>
+          <span class="badge topic-tag">Arrays</span>
+        </div>
+        <p class="question-text">Given an array of numbers and a target, return the indexes of the two numbers that add up to the target. Aim for a single pass through the array.</p>
+        <pre class="code-block"><code>twoSum([2, 7, 11, 15], 9); // [0, 1]</code></pre>
+        <details class="hint-box">
+          <summary>Need a Hint?</summary>
+          <p>Store each number you have seen in a <code>Map</code> together with its index, and look for <code>target - current</code>.</p>
+        </details>
+        <details class="solution-box">
+          <summary>Show Answer &amp; Explanation</summary>
+          <div class="explanation-content">
+            <p><code>const seen = new Map(); for (let i = 0; i &lt; nums.length; i++) { const need = target - nums[i]; if (seen.has(need)) return [seen.get(need), i]; seen.set(nums[i], i); } return [];</code> This is O(n) instead of the O(n²) double loop.</p>
+          </div>
+        </details>
+      </div>
+
+    </section>
+
+  </main>
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

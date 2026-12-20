@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - My Learning</title>
+    <!-- Link to the shared external CSS file -->
+    <link rel="stylesheet" href="try1.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER &amp; NAVIGATION ================= -->
+  <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html" class="active">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="learning-main">
+
+    <!-- Page Intro -->
+    <section class="page-intro">
+      <h2>My Learning &amp; Progress</h2>
+      <p>Track your solved questions, topic mastery, and past quiz results in real time.</p>
+    </section>
+
+    <!-- Summary Statistics Cards (Using div with IDs for JavaScript updates) -->
+    <section class="stats-section">
+      <div class="stats-grid">
+        
+        <div class="stat-card">
+          <h3>Problems Solved</h3>
+          <!-- JavaScript will update the number inside this span -->
+          <p class="stat-number"><span id="solved-count">0</span> / <span id="total-question-count">0</span></p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Total Points</h3>
+          <p class="stat-number"><span id="total-points">0</span> pts</p>
+        </div>
+
+        <div class="stat-card">
+          <h3>Average Quiz Score</h3>
+          <p class="stat-number"><span id="avg-score">0</span>%</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Topic Progress Bars Section -->
+    <section class="progress-section">
+      <h3>Course Progress by Topic</h3>
+
+      <div class="progress-item">
+        <label for="prog-loops">Loops &amp; Conditions (<span id="text-loops">0%</span>)</label>
+        <progress id="prog-loops" value="0" max="100">0%</progress>
+      </div>
+
+      <div class="progress-item">
+        <label for="prog-arrays">Arrays &amp; Lists (<span id="text-arrays">0%</span>)</label>
+        <progress id="prog-arrays" value="0" max="100">0%</progress>
+      </div>
+
+      <div class="progress-item">
+        <label for="prog-functions">Functions &amp; Methods (<span id="text-functions">0%</span>)</label>
+        <progress id="prog-functions" value="0" max="100">0%</progress>
+      </div>
+    </section>
+
+    <!-- Past Quiz Results Table -->
+    <section class="history-section">
+      <h3>Quiz History</h3>
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Quiz</th>
+            <th>Score</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <!-- JavaScript will insert new rows inside this tbody -->
+        <tbody id="results-table-body">
+          <tr>
+            <td colspan="4">No quizzes completed yet. Go to Exam Preparation to start!</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+
+  <!-- Link to JavaScript file for dynamic progress tracking -->
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

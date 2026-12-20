@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Language Overview</title>
+     <link rel="stylesheet" href="try1.css" />
+</head>
+<body>
+  <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="overview-main">
+    <section id="languages-overview" class="overview-container">
+      <h3>Selected Languages Overview</h3>
+
+      <article class="overview-card" data-lang-overview="cpp">
+        <h4>C++ Overview</h4>
+        <p>A high-performance, compiled language widely used for system programming, game engines, and competitive programming where memory control and speed matter.</p>
+        <a href="practise.html?language=cpp" class="btn-primary">Practise C++</a>
+      </article>
+
+      <article class="overview-card" data-lang-overview="java">
+        <h4>Java Overview</h4>
+        <p>An object-oriented, platform-independent language ("Write Once, Run Anywhere") heavily used in enterprise backends, Android apps, and large-scale systems.</p>
+        <a href="practise.html?language=java" class="btn-primary">Practise Java</a>
+      </article>
+
+      <article class="overview-card" data-lang-overview="python">
+        <h4>Python Overview</h4>
+        <p>A clean, readable language ideal for rapid development, data science, artificial intelligence, automation, and web backends.</p>
+        <a href="practise.html?language=python" class="btn-primary">Practise Python</a>
+      </article>
+
+      <article class="overview-card" data-lang-overview="javascript">
+        <h4>JavaScript Overview</h4>
+        <p>The core language of the web, enabling interactive frontends, dynamic user interfaces, and full-stack server applications with Node.js.</p>
+        <a href="practise.html?language=javascript" class="btn-primary">Practise JavaScript</a>
+      </article>
+      <p class="overview-back"><a href="home.html" class="btn-secondary">Back to Home</a></p>
+    </section>
+  </main>
+
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

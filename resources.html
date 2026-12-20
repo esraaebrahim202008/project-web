@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Learning Resources</title>
+    <!-- Link to the shared external CSS file -->
+    <link rel="stylesheet" href="try1.css" />
+</head>
+<body>
+   <!-- ================= HEADER &amp; NAVIGATION ================= -->
+  <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html" class="active">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="resources-main">
+
+    <!-- Page Intro -->
+    <section class="page-intro">
+      <h2>Curated Learning Resources</h2>
+      <p>Explore recommended YouTube playlists, tutorials, and coding platforms to strengthen your programming skills.</p>
+    </section>
+
+    <!-- YouTube Playlists Section -->
+    <section class="youtube-section">
+      <h3>Recommended YouTube Playlists</h3>
+      <div class="resources-grid">
+
+        <div class="resource-card">
+          <h4>C++ Programming for Beginners (Full Course)</h4>
+          <p>Step-by-step video tutorials covering variables, loops, arrays, and functions from scratch.</p>
+          <a href="https://www.youtube.com/results?search_query=c%2B%2B+programming+full+course" target="_blank" rel="noopener noreferrer" class="btn-primary">Watch Playlist</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>Problem Solving &amp; Tracing Practice</h4>
+          <p>Video walkthroughs explaining how to trace code and solve university exam problems.</p>
+          <a href="https://www.youtube.com/results?search_query=c%2B%2B+problem+solving+for+beginners" target="_blank" rel="noopener noreferrer" class="btn-primary">Watch Playlist</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- External Educational Websites Section -->
+    <section class="websites-section">
+      <h3>Helpful Programming Websites</h3>
+      <div class="resources-grid">
+
+        <div class="resource-card">
+          <h4>W3Schools</h4>
+          <p>Clear, beginner-friendly C++ tutorials with interactive "Try it Yourself" code examples.</p>
+          <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Visit W3Schools</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>GeeksforGeeks</h4>
+          <p>Detailed programming articles, data structures guides, and university practice questions.</p>
+          <a href="https://www.geeksforgeeks.org/c-plus-plus/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Visit GeeksforGeeks</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>HackerRank</h4>
+          <p>Practice coding challenges and improve your problem-solving speed and logic.</p>
+          <a href="https://www.hackerrank.com/domains/cpp" target="_blank" rel="noopener noreferrer" class="btn-secondary">Visit HackerRank</a>
+        </div>
+
+        <div class="resource-card">
+          <h4>Stack Overflow</h4>
+          <p>Find answers to specific programming errors and learn from the global developer community.</p>
+          <a href="https://stackoverflow.com/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Visit Stack Overflow</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Student Shared Resources Section (Dynamic via JavaScript) -->
+    <section class="shared-resources-section">
+      <h3>Student-Recommended Links</h3>
+      <p>Found a great tutorial or video? Add it below to share with your classmates.</p>
+
+      <form id="add-resource-form" class="resource-form">
+        <div class="form-group">
+          <label for="res-title">Resource Title:</label>
+          <input type="text" id="res-title" name="resTitle" placeholder="e.g., C++ Pointers Explained in 10 Minutes" required="required" />
+        </div>
+
+        <div class="form-group">
+          <label for="res-url">Link (URL):</label>
+          <input type="url" id="res-url" name="resUrl" placeholder="https://..." required="required" />
+        </div>
+
+        <button type="submit" class="btn-primary">Add Resource</button>
+      </form>
+
+      <!-- JavaScript will insert student-added links into this list -->
+      <ul id="student-resources-list" class="custom-links-list">
+        <li id="empty-resources-msg">No student links added yet.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+
+  <!-- Link to JavaScript file -->
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

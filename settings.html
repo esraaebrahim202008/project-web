@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Settings</title>
+    <!-- Link to the shared external CSS file -->
+    <link rel="stylesheet" href="try1.css" />
+</head>
+<body>
+    <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html" class="active">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="settings-main">
+
+    <!-- Page Intro -->
+    <section class="page-intro">
+      <h2>Account &amp; Study Settings</h2>
+      <p>Customize your profile information and learning preferences.</p>
+    </section>
+
+    <!-- Settings Form Section -->
+    <section class="settings-section">
+      <form id="settings-form" class="settings-form">
+
+        <!-- Profile Information -->
+        <fieldset class="settings-group">
+          <legend>Student Profile</legend>
+
+          <div class="form-group">
+            <label for="student-name">Display Name:</label>
+            <input type="text" id="student-name" name="studentName" required="required" minlength="2" maxlength="80" placeholder="Enter your name" />
+          </div>
+
+          <div class="form-group">
+            <label for="student-email">University Email:</label>
+            <input type="email" id="student-email" name="studentEmail" required="required" maxlength="254" placeholder="student@university.edu" />
+          </div>
+        </fieldset>
+
+        <!-- Learning Preferences -->
+        <fieldset class="settings-group">
+          <legend>Study Preferences</legend>
+
+          <div class="form-group">
+            <label for="pref-language">Preferred Programming Language:</label>
+            <select id="pref-language" name="prefLanguage">
+              <option value="cpp">C++</option>
+              <option value="python">Python</option>
+              <option value="java">Java</option>
+              <option value="javascript">JavaScript</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="pref-difficulty">Default Practice Difficulty:</label>
+            <select id="pref-difficulty" name="prefDifficulty">
+              <option value="all">All Levels</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="show-hints-auto" name="showHintsAuto" />
+            <label for="show-hints-auto">Automatically expand hints in Practice questions</label>
+          </div>
+        </fieldset>
+
+        <!-- Save &amp; Reset Data Actions -->
+        <div class="settings-actions">
+          <button type="submit" class="btn-primary">Save Settings</button>
+          <button type="button" id="reset-progress-btn" class="btn-secondary">Reset All Learning Progress</button>
+        </div>
+
+        <!-- Feedback Message (Displayed by JavaScript when saved) -->
+        <p id="settings-feedback" class="feedback-msg" hidden="hidden"></p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

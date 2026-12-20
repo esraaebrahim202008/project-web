@@ -1,0 +1,31 @@
+{
+    "siteName": "CodeLearn",
+    "resources": [
+        {
+            "title": "JavaScript for Beginners",
+            "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript",
+            "type": "Documentation"
+        },
+        {
+            "title": "Java Programming Tutorials",
+            "url": "https://dev.java/learn/",
+            "type": "Tutorial"
+        },
+        {
+            "title": "Python Tutorial",
+            "url": "https://docs.python.org/3/tutorial/",
+            "type": "Documentation"
+        }
+    ],
+    "languages": [
+        "cpp",
+        "java",
+        "python",
+        "javascript"
+    ],
+    "topics": [
+        "loops",
+        "arrays",
+        "functions"
+    ]
+}

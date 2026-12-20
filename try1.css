@@ -1,0 +1,1211 @@
+/* the * is universal selector that selects everything on the webpage*/
+/* setting the margin and padding to 0 to remove all the default spacing*/
+/*order-box: Padding and borders are included inside the specified width.*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*define root elements in the website llike having the settings*/
+/* the two dashes are put to  define the variables*/
+:root {
+    --bg-color: #0b1020;
+    --section-color: #151d32;
+    --card-color: #1b2640;
+    --primary-color: #7c5cff;
+    --secondary-color: #00c2ff;
+    --text-color: #f1f5ff;
+    --muted-color: #a6b1c8;
+    --border-color: #2d3a56;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.7;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+
+/* =================================
+   2. WELCOME PAGE
+================================= */
+
+#welcome {
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 40px 20px;
+
+    background: linear-gradient(135deg, #0b1020, #192747, #282052);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    text-align: center;
+}
+
+#welcome h1 {
+    font-size: 55px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+    text-shadow: 0 0 20px rgba(124, 92, 255, 0.4);
+}
+
+#welcome .welcome-btn {
+    min-width: 150px;
+    padding: 14px 30px;
+    margin: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#welcome .signin {
+    background: linear-gradient(135deg, #7c5cff, #5740d9);
+    color: white;
+    border: 2px solid #7c5cff;
+}
+
+#welcome .login {
+    background: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+}
+
+#welcome .welcome-tagline {
+    max-width: 560px;
+    margin: -15px auto 25px;
+    font-size: 18px;
+}
+
+#welcome .welcome-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#welcome .welcome-btn {
+    display: inline-block;
+}
+
+#welcome .signin:hover {
+    background: #5740d9;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 20px rgba(124, 92, 255, 0.4);
+}
+
+#welcome .login:hover {
+    background: var(--secondary-color);
+    color: var(--bg-color);
+    transform: translateY(-4px);
+}
+
+#welcome-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    background: rgba(11, 16, 32, 0.6);
+    border-top: 1px solid var(--border-color);
+}
+
+#welcome-footer p {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+
+/* =================================
+   3. SIGN UP & SIGN IN PAGES
+================================= */
+
+#logging-in,
+#signing-in {
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+
+    background: linear-gradient(135deg, #0b1020, #192747, #282052);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#logging-in > header,
+#signing-in > header {
+    width: 100%;
+    padding: 15px 5%;
+    text-align: center;
+}
+
+#logging-in header h1,
+#signing-in header h1 {
+    color: var(--primary-color);
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+#logging-in main,
+#signing-in main {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+    padding: 35px;
+
+    background-color: var(--section-color);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+#logging-in main h1,
+#signing-in main h1 {
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#logging-in label,
+#signing-in label {
+    display: inline-block;
+    color: var(--muted-color);
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+#logging-in input:not([type="checkbox"]),
+#signing-in input:not([type="checkbox"]) {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+
+    background-color: #0f172a;
+    color: white;
+
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    outline: none;
+}
+
+#logging-in input:focus,
+#signing-in input:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 8px rgba(124, 92, 255, 0.3);
+}
+
+#signing-in input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    margin-right: 7px;
+}
+
+#signing-in input[type="checkbox"] + label {
+    display: inline;
+    font-weight: normal;
+}
+
+#logging-in main button,
+#signing-in main button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+}
+
+#logging-in main button a,
+#signing-in main button a {
+    color: white;
+}
+
+#login-footer,
+#signin-footer {
+    width: 100%;
+    padding: 20px;
+    margin-top: auto;
+    text-align: center;
+
+    background-color: rgba(11, 16, 32, 0.6);
+    border-top: 1px solid var(--border-color);
+}
+
+#login-footer p,
+#signin-footer p {
+    color: var(--muted-color);
+    font-size: 13px;
+}
+
+
+/* =================================
+   4. HEADER & NAVIGATION
+================================= */
+
+#main-header {
+    background-color: #111a2e;
+    min-height: 85px;
+    padding: 18px 5%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.logo h1 {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--primary-color);
+    letter-spacing: 1px;
+}
+
+#main-navbar {
+    flex: 1;
+}
+
+#main-navbar ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#main-navbar a {
+    display: block;
+    color: var(--muted-color);
+    font-size: 14px;
+    padding: 9px 12px;
+    border-radius: 8px;
+}
+
+#main-navbar a:hover,
+#main-navbar a.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+
+/* =================================
+   5. GENERAL MAIN CONTENT
+================================= */
+
+main {
+    width: 90%;
+    max-width: 1250px;
+    margin: 40px auto;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: var(--text-color);
+}
+
+h3 {
+    font-size: 23px;
+    margin-bottom: 18px;
+    color: var(--secondary-color);
+}
+
+h4 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: var(--muted-color);
+}
+
+
+/* =================================
+   6. PROGRAMMING PRACTICE PAGE
+================================= */
+
+#practice-main {
+    min-height: 75vh;
+    padding: 20px 0;
+}
+
+.page-intro {
+    background: linear-gradient(135deg, #192747, #282052);
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 40px;
+}
+
+.page-intro h2 {
+    color: white;
+}
+
+.page-intro > p {
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   7. FILTER FORM
+================================= */
+
+.filter-form {
+    background-color: var(--section-color);
+    padding: 25px;
+    border-radius: 12px;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+
+    border: 1px solid var(--border-color);
+}
+
+.filter-form p {
+    width: 100%;
+    font-weight: bold;
+    color: white;
+}
+
+.filter-form label {
+    color: var(--muted-color);
+    margin-right: 5px;
+}
+
+.filter-form input[type="checkbox"] {
+    accent-color: var(--primary-color);
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.filter-form select {
+    background-color: #0f172a;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 11px 14px;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    max-width: 100%;
+    cursor: pointer;
+}
+
+.filter-form select:focus {
+    border-color: var(--primary-color);
+}
+
+
+/* =================================
+   8. BUTTONS
+================================= */
+
+button,
+.btn-primary {
+    background: linear-gradient(135deg, #7c5cff, #5740d9);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+button:hover,
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(124, 92, 255, 0.3);
+}
+
+#submit-filter-btn {
+    margin-top: 10px;
+}
+
+
+/* =================================
+   9. LANGUAGE OVERVIEW PAGE
+================================= */
+
+.overview-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 40px auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.overview-container h3 {
+    grid-column: 1 / -1;
+    color: var(--secondary-color);
+    margin-bottom: 10px;
+}
+
+.overview-card {
+    background-color: var(--card-color);
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    transition: 0.3s ease;
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.overview-card h4 {
+    color: var(--secondary-color);
+    font-size: 21px;
+}
+
+.overview-card p {
+    margin: 15px 0;
+}
+
+.overview-back {
+    grid-column: 1 / -1;
+}
+
+
+/* =================================
+   10. PROGRAMMING QUESTIONS PAGE
+================================= */
+
+.questions-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 40px auto;
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.question-card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.question-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.question-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.question-header h3 {
+    width: 100%;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.question-text {
+    margin-bottom: 20px;
+}
+
+
+/* =================================
+   11. BADGES
+================================= */
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.lang-tag {
+    background-color: #263b65;
+    color: #8ec5ff;
+}
+
+.difficulty-easy {
+    background-color: #164d3a;
+    color: #62e6a6;
+}
+
+.difficulty-medium {
+    background-color: #59421d;
+    color: #ffd36b;
+}
+
+.difficulty-hard {
+    background-color: #5c2533;
+    color: #ff8da4;
+}
+
+.topic-tag {
+    background-color: #45316e;
+    color: #d0baff;
+}
+
+
+/* =================================
+   12. CODE BLOCKS
+================================= */
+
+.code-block {
+    background-color: #080e1b;
+    color: #80e5d0;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin: 18px 0;
+    border: 1px solid #303c54;
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+code {
+    font-family: Consolas, monospace;
+    color: #80e5d0;
+}
+
+
+/* =================================
+   13. HINTS & SOLUTIONS
+================================= */
+
+details {
+    background-color: #111b30;
+    padding: 14px;
+    border-radius: 8px;
+    margin-top: 12px;
+    border: 1px solid var(--border-color);
+}
+
+details summary {
+    cursor: pointer;
+    color: var(--secondary-color);
+    font-weight: bold;
+}
+
+details p {
+    margin-top: 12px;
+}
+
+.solution-box[open] {
+    border-color: #27b982;
+}
+
+.hint-box[open] {
+    border-color: var(--secondary-color);
+}
+
+.explanation-content {
+    padding-top: 12px;
+}
+
+
+/* =================================
+   14. OTHER PAGE CARDS
+================================= */
+
+.card,
+.resource-card,
+.learning-card,
+.challenge-card,
+.exam-card,
+.community-card {
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.card:hover,
+.resource-card:hover,
+.learning-card:hover,
+.challenge-card:hover,
+.exam-card:hover,
+.community-card:hover {
+    border-color: var(--primary-color);
+    transform: translateY(-4px);
+}
+
+.card h3,
+.resource-card h3,
+.learning-card h3,
+.challenge-card h3,
+.exam-card h3,
+.community-card h3 {
+    color: var(--secondary-color);
+}
+
+
+/* =================================
+   15. GENERAL LINKS
+================================= */
+
+a {
+    color: var(--secondary-color);
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+
+/* =================================
+   16. FOOTERS
+================================= */
+
+#main-footer {
+    background-color: #111a2e;
+    padding: 25px;
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+    margin-top: 40px;
+}
+
+#main-footer p {
+    font-size: 13px;
+}
+
+
+/* =================================
+   17. HORIZONTAL LINES
+================================= */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 40px 0;
+}
+
+
+/* =================================
+   18. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    #main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #main-navbar ul {
+        justify-content: center;
+    }
+
+    .questions-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    #welcome h1 {
+        font-size: 36px;
+    }
+
+    #welcome .welcome-btn {
+        min-width: 130px;
+        padding: 12px 20px;
+    }
+
+    #logging-in main,
+    #signing-in main {
+        padding: 25px 20px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .page-intro {
+        padding: 20px;
+    }
+
+    .overview-container {
+        grid-template-columns: 1fr;
+        width: 94%;
+    }
+
+    .filter-form {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #main-navbar ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #main-navbar li {
+        width: 100%;
+    }
+
+    #main-navbar a {
+        text-align: center;
+    }
+
+    .question-card {
+        padding: 18px;
+    }
+
+    .questions-container {
+        width: 94%;
+        padding: 10px;
+    }
+
+}
+/* Sign-up / log-in feedback messages (created by api.js) */
+.form-message {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    background: #e8f4ff;
+    color: #0b3d66;
+    font-size: 0.95rem;
+}
+.form-message.error {
+    background: #fdecec;
+    color: #8a1c1c;
+}
+
+
+/* =================================
+   12. SHARED PAGE COMPONENTS
+   (forms, quiz, progress, community, resources)
+================================= */
+
+/* Secondary button: outlined version of .btn-primary */
+.btn-secondary,
+button.btn-secondary {
+    background: transparent;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: var(--secondary-color);
+    color: var(--bg-color);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: default;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Section blocks on every inner page */
+.quiz-section,
+.results-box,
+.stats-section,
+.progress-section,
+.history-section,
+.challenges-section,
+.discussion-section,
+.youtube-section,
+.websites-section,
+.shared-resources-section,
+.settings-section {
+    margin-bottom: 40px;
+}
+
+.quiz-section > p,
+.shared-resources-section > p {
+    margin-bottom: 20px;
+}
+
+/* Form fields (settings, community, resources) */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    color: var(--text-color);
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.form-group input:not([type="checkbox"]),
+.form-group select,
+.form-group textarea {
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 11px 14px;
+    color: var(--text-color);
+    font-size: 15px;
+    font-family: inherit;
+    width: 100%;
+    max-width: 600px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: center;
+}
+
+.checkbox-group label {
+    font-weight: normal;
+}
+
+.settings-group,
+.post-form,
+.resource-form {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.settings-group legend {
+    color: var(--secondary-color);
+    font-weight: bold;
+    font-size: 18px;
+    padding: 0 8px;
+}
+
+.post-form h4 {
+    color: var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.settings-actions,
+.quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.feedback-msg {
+    margin: 15px 0;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background-color: rgba(0, 194, 255, 0.1);
+    border-left: 4px solid var(--secondary-color);
+    color: var(--text-color);
+}
+
+/* Quiz */
+.quiz-question-box {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    padding: 20px 25px;
+    margin-bottom: 18px;
+}
+
+.quiz-question-box legend {
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.quiz-question-box.correct {
+    border-color: #2ecc71;
+}
+
+.quiz-question-box.incorrect {
+    border-color: #ff5c7a;
+}
+
+.option-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+}
+
+.option-item input,
+.option-item label {
+    cursor: pointer;
+}
+
+.results-box {
+    background-color: var(--card-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 13px;
+    padding: 25px;
+}
+
+.results-box h3 {
+    margin-bottom: 10px;
+}
+
+/* My Learning statistics */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    padding: 25px;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.stat-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--text-color);
+}
+
+.progress-item {
+    margin-bottom: 18px;
+}
+
+.progress-item label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.progress-item progress {
+    width: 100%;
+    height: 14px;
+    accent-color: var(--primary-color);
+}
+
+.results-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card-color);
+    border-radius: 13px;
+    overflow: hidden;
+}
+
+.results-table th,
+.results-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.results-table th {
+    background-color: var(--section-color);
+    color: var(--secondary-color);
+}
+
+.results-table td {
+    color: var(--muted-color);
+}
+
+/* Community */
+.points-banner {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: rgba(124, 92, 255, 0.15);
+    border: 1px solid var(--primary-color);
+}
+
+.challenges-grid,
+.resources-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.challenge-card,
+.resource-card {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.challenge-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+}
+
+.points-badge {
+    background-color: rgba(0, 194, 255, 0.15);
+    color: var(--secondary-color);
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.challenge-card button,
+.resource-card a {
+    margin-top: auto;
+}
+
+.posts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.community-post {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--primary-color);
+    border-radius: 10px;
+    padding: 18px 22px;
+}
+
+.community-post .post-meta {
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+/* Resources */
+.resource-card h4 {
+    color: var(--secondary-color);
+}
+
+.custom-links-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.custom-links-list li {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: var(--muted-color);
+}
+
+/* Practice page "Mark as Completed" button spacing */
+.mark-question-complete {
+    margin-top: 15px;
+}
+
+@media (max-width: 900px) {
+    .stats-grid,
+    .challenges-grid,
+    .resources-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Keep all navigation links (including Log out) on one row on laptop screens */
+#main-navbar ul {
+    gap: 2px;
+}
+
+#main-navbar a {
+    padding: 8px 10px;
+}
+
+#main-navbar #logout-link {
+    color: #ff8fa3;
+}
+
+#main-navbar #logout-link:hover {
+    background-color: #ff5c7a;
+    color: white;
+}
+
+/* Progress bars in the site colours */
+.progress-item progress {
+    appearance: none;
+    -webkit-appearance: none;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: var(--card-color);
+}
+
+.progress-item progress::-webkit-progress-bar {
+    background-color: var(--card-color);
+}
+
+.progress-item progress::-webkit-progress-value {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+.progress-item progress::-moz-progress-bar {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}

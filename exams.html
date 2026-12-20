@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Exam Preparation</title>
+    <!-- Link to the shared external CSS file -->
+    <link rel="stylesheet" href="try1.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER &amp; NAVIGATION ================= -->
+  <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html" class="active">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="exams-main">
+
+    <!-- Page Intro -->
+    <section class="page-intro">
+      <h2>Exam Preparation &amp; Quizzes</h2>
+      <p>Test your knowledge with university-level C++ quizzes and review your results immediately.</p>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section">
+      <h3>C++ Fundamentals Quick Quiz</h3>
+      <p>5 questions · You need 50% to pass · Your result is saved to My Learning.</p>
+
+      <form id="cpp-quiz-form" class="quiz-form">
+
+        <!-- Quiz Question 1 (data-answer stores the correct value for JS) -->
+        <fieldset class="quiz-question-box" data-answer="b">
+          <legend>Question 1: Which operator is used to get the remainder of a division in C++?</legend>
+          
+          <div class="option-item">
+            <input type="radio" id="q1-a" name="question1" value="a" />
+            <label for="q1-a"><code>/</code> (Forward Slash)</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q1-b" name="question1" value="b" />
+            <label for="q1-b"><code>%</code> (Modulus Operator)</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q1-c" name="question1" value="c" />
+            <label for="q1-c"><code>*</code> (Asterisk)</label>
+          </div>
+        </fieldset>
+
+        <!-- Quiz Question 2 (data-answer stores the correct value for JS) -->
+        <fieldset class="quiz-question-box" data-answer="b">
+          <legend>Question 2: How many times will the following loop execute? <code>for(int i = 0; i &lt; 5; i++)</code></legend>
+          
+          <div class="option-item">
+            <input type="radio" id="q2-a" name="question2" value="a" />
+            <label for="q2-a">4 times</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q2-b" name="question2" value="b" />
+            <label for="q2-b">5 times</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q2-c" name="question2" value="c" />
+            <label for="q2-c">6 times</label>
+          </div>
+        </fieldset>
+
+
+        <fieldset class="quiz-question-box" data-answer="c">
+          <legend>Question 3: What is the index of the first element in a C++ array?</legend>
+
+          <div class="option-item">
+            <input type="radio" id="q3-a" name="question3" value="a" />
+            <label for="q3-a">1</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q3-b" name="question3" value="b" />
+            <label for="q3-b">-1</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q3-c" name="question3" value="c" />
+            <label for="q3-c">0</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz-question-box" data-answer="a">
+          <legend>Question 4: Which keyword is used for a function that does not return a value?</legend>
+
+          <div class="option-item">
+            <input type="radio" id="q4-a" name="question4" value="a" />
+            <label for="q4-a"><code>void</code></label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q4-b" name="question4" value="b" />
+            <label for="q4-b"><code>null</code></label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q4-c" name="question4" value="c" />
+            <label for="q4-c"><code>empty</code></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="quiz-question-box" data-answer="b">
+          <legend>Question 5: What is printed by <code>int x = 7 / 2; cout &lt;&lt; x;</code>?</legend>
+
+          <div class="option-item">
+            <input type="radio" id="q5-a" name="question5" value="a" />
+            <label for="q5-a">3.5</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q5-b" name="question5" value="b" />
+            <label for="q5-b">3</label>
+          </div>
+
+          <div class="option-item">
+            <input type="radio" id="q5-c" name="question5" value="c" />
+            <label for="q5-c">4</label>
+          </div>
+        </fieldset>
+
+        <!-- Submit &amp; Reset Buttons -->
+        <div class="quiz-actions">
+          <button type="submit" class="btn-primary">Submit Quiz</button>
+          <button type="reset" class="btn-secondary">Clear Answers</button>
+        </div>
+
+      </form>
+    </section>
+
+    <!-- Dynamic Quiz Results Section (Hidden until user submits) -->
+    <section id="quiz-results" class="results-box" hidden="hidden">
+      <h3>Quiz Result</h3>
+      <p><strong>Exam:</strong> <span id="exam-title">C++ Fundamentals Quick Quiz</span></p>
+      <p><strong>Score:</strong> <span id="quiz-score">0 / 0</span> (<span id="quiz-percentage">0%</span>)</p>
+      <p><strong>Status:</strong> <span id="quiz-status"></span></p>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+
+  <!-- Link to JavaScript file -->
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>

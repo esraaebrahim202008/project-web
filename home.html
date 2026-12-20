@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Home</title>
+    <link rel="stylesheet" href="try1.css" />
+    
+</head>
+<body>
+    <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="practice-main">
+
+   
+    <section class="page-intro">
+      <h2>Welcome back<span id="home-student-name"></span>!</h2>
+      <p>Select the programming language you are learning, choose a topic and difficulty, and jump straight into your practice.</p>
+      <p>Not sure which language to choose? Read the <a href="overview.html">language overview</a>.</p>
+      
+      
+      <form id="filter-form" class="filter-form" action="practise.html" method="GET">
+        
+
+    <p>Select a Programming Language:</p>
+
+    <input type="radio" id="cpp" name="language" value="cpp" required="required" />
+    <label for="cpp">C++</label>
+
+    <input type="radio" id="java" name="language" value="java" />
+    <label for="java">Java</label>
+
+    <input type="radio" id="python" name="language" value="python" />
+    <label for="python">Python</label>
+
+    <input type="radio" id="javascript" name="language" value="javascript" />
+    <label for="javascript">JavaScript</label>
+
+        <label for="topic-select">Topic:</label>
+        <select id="topic-select" name="topic">
+          <option value="all">All Topics</option>
+          <option value="loops">Loops &amp; Conditions</option>
+          <option value="arrays">Arrays &amp; Lists</option>
+          <option value="functions">Functions &amp; Methods</option>
+        </select>
+
+        <label for="difficulty-select">Difficulty:</label>
+        <select id="difficulty-select" name="difficulty">
+          <option value="all">All Levels</option>
+          <option value="easy">Easy</option>
+          <option value="medium">Medium</option>
+          <option value="hard">Hard</option>
+        </select>
+
+        <button type="submit" id="submit-filter-btn" class="btn-primary">Start Practice</button>
+      </form>
+    </section>
+  </main>
+
+  <footer id="main-footer">
+      <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+    </footer>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

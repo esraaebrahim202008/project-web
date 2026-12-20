@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeLearn - Challenges &amp; Community</title>
+    <!-- Link to the shared external CSS file -->
+    <link rel="stylesheet" href="try1.css" />
+</head>
+<body>
+  <!-- ================= HEADER &amp; NAVIGATION ================= -->
+  <header id="main-header">
+    <div class="logo">
+      <h1>CodeLearn</h1>
+    </div>
+    <nav id="main-navbar">
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="practise.html">Programming Practice</a></li>
+        <li><a href="exams.html">Exam Preparation</a></li>
+        <li><a href="mylearning.html">My Learning</a></li>
+        <li><a href="community.html" class="active">Challenges &amp; Community</a></li>
+        <li><a href="resources.html">Learning Resources</a></li>
+        <li><a href="settings.html">Settings</a></li>
+        <li><a href="index.html" id="logout-link">Log out</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  
+<main id="community-main">
+
+    <!-- Page Intro &amp; User Points Banner -->
+    <section class="page-intro">
+      <h2>Programming Challenges &amp; Student Community</h2>
+      <p>Solve weekly coding challenges to earn points, or ask questions and share resources with fellow students.</p>
+      <div class="points-banner">
+        <p><strong>Your Current Points:</strong> <span id="community-user-points">0</span> pts</p>
+      </div>
+    </section>
+
+    <!-- Coding Challenges Section -->
+    <section class="challenges-section">
+      <h3>Active Programming Challenges</h3>
+      <div class="challenges-grid">
+
+        <!-- Challenge Card 1 -->
+        <div class="challenge-card" data-points="50">
+          <div class="challenge-header">
+            <h4>Challenge 1: Palindrome Number Checker</h4>
+            <span class="points-badge">+50 Points</span>
+          </div>
+          <p>Write a C++ program that checks whether a given integer reads the same backward as forward (e.g., 121 is a palindrome).</p>
+          <button type="button" class="btn-primary complete-challenge-btn">Mark as Completed</button>
+        </div>
+
+        <!-- Challenge Card 2 -->
+        <div class="challenge-card" data-points="100">
+          <div class="challenge-header">
+            <h4>Challenge 2: Matrix Diagonal Sum</h4>
+            <span class="points-badge">+100 Points</span>
+          </div>
+          <p>Given a 3x3 2D array in C++, calculate and print the sum of its primary diagonal elements.</p>
+          <button type="button" class="btn-primary complete-challenge-btn">Mark as Completed</button>
+        </div>
+
+        <!-- Challenge Card 3 -->
+        <div class="challenge-card" data-points="75">
+          <div class="challenge-header">
+            <h4>Challenge 3: Word Frequency Counter</h4>
+            <span class="points-badge">+75 Points</span>
+          </div>
+          <p>Write a Python program that reads a sentence and prints how many times each word appears, ignoring upper and lower case.</p>
+          <button type="button" class="btn-primary complete-challenge-btn">Mark as Completed</button>
+        </div>
+
+        <!-- Challenge Card 4 -->
+        <div class="challenge-card" data-points="150">
+          <div class="challenge-header">
+            <h4>Challenge 4: Remove Duplicates Without Set</h4>
+            <span class="points-badge">+150 Points</span>
+          </div>
+          <p>Write a JavaScript function that removes duplicate values from an array while keeping the original order, without using <code>Set</code>.</p>
+          <button type="button" class="btn-primary complete-challenge-btn">Mark as Completed</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Community Discussion &amp; Question Sharing Section -->
+    <section class="discussion-section">
+      <h3>Student Discussions &amp; Shared Questions</h3>
+
+      <!-- Form to Post a New Question / Resource -->
+      <form id="new-post-form" class="post-form">
+        <h4>Ask a Question or Share a Resource</h4>
+        
+        <div class="form-group">
+          <label for="post-author">Your Name:</label>
+          <input type="text" id="post-author" name="author" placeholder="Enter your name" required="required" />
+        </div>
+
+        <div class="form-group">
+          <label for="post-title">Topic / Question Title:</label>
+          <input type="text" id="post-title" name="title" placeholder="e.g., How to pass an array to a function in C++?" required="required" />
+        </div>
+
+        <div class="form-group">
+          <label for="post-content">Details:</label>
+          <textarea id="post-content" name="content" rows="4" placeholder="Write your question, code snippet, or helpful link here..." required="required"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Post to Community</button>
+      </form>
+
+      <!-- Dynamic Container: JavaScript will insert student posts here -->
+      <div id="posts-container" class="posts-list">
+        <p id="empty-posts-msg">No posts yet. Be the first to ask a question or share a tip!</p>
+      </div>
+    </section>
+
+  </main>
+  <!-- ================= FOOTER ================= -->
+  <footer id="main-footer">
+    <p>&copy; 2026 CodeLearn - CSIT Group 4 (Section 12). All rights reserved.</p>
+  </footer>
+
+  <!-- Link to JavaScript file -->
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
